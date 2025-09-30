@@ -1,0 +1,11 @@
+{
+    "rewrites": [],
+    "redirects": [],
+    "basic":[
+        "user:pass"
+    ],
+    "ip_restrictions":[],
+    "error_page": {
+        "status404":"/404.html"
+    }
+}

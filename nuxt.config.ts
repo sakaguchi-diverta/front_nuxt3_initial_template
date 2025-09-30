@@ -1,5 +1,16 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
-  devtools: { enabled: true }
+  ssr: true,
+
+  features: {
+    inlineStyles: true
+  },
+
+  nitro: {
+    compatibilityDate: '2025-09-30',
+    prerender: {
+      crawlLinks: true,
+      routes: ['/']
+    }
+  }
 })

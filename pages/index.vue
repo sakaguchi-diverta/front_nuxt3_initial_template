@@ -1,24 +1,6 @@
 <template>
   <div class="home-container">
-    <h1>Welcome to Nuxt 3</h1>
-    <p>これはホームページです。</p>
-    <div class="navigation-links">
-      <h2>サイトナビゲーション</h2>
-      <div class="link-grid">
-        <NuxtLink to="/about" class="nav-card">
-          <h3>About Us</h3>
-          <p>私たちについて</p>
-        </NuxtLink>
-        <NuxtLink to="/contact" class="nav-card">
-          <h3>Contact</h3>
-          <p>お問い合わせ</p>
-        </NuxtLink>
-        <NuxtLink to="/blog" class="nav-card">
-          <h3>Blog</h3>
-          <p>最新の記事</p>
-        </NuxtLink>
-      </div>
-    </div>
+    <h1>DevelopDevelop</h1>
   </div>
 </template>
 

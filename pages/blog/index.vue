@@ -1,7 +1,7 @@
 <template>
   <div class="blog-container">
     <h1>Blog</h1>
-    <p class="lead">最新の記事</p>
+    <p class="lead">最新の記事_</p>
     
     <div v-if="posts && posts.length" class="blog-grid">
       <article v-for="post in posts" :key="post.topics_id" class="blog-card">
